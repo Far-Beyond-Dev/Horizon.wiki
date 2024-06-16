@@ -1,4 +1,4 @@
-# Common Issues
+## Common Issues
 
 - **Connection Errors**: Ensure that the server is running and accessible from client applications.
 - **Dependency Problems**: Check Docker logs for any issues during container initialization.

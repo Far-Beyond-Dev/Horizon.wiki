@@ -1,11 +1,11 @@
-#### Prerequisites
+## Prerequisites
 Before installing Horizon, ensure that you have the following prerequisites:
 
 - Docker installed on your system.
 - Git for cloning the Horizon repository.
 - Basic understanding of Docker and containerized applications.
 
-#### Installation Steps
+## Installation Steps
 
 1. Clone the Horizon repository from GitHub:
 

@@ -34,13 +34,20 @@ This section guides you through the process of adding your own custom event to a
 
 2. **Update the Main File to Include Your Custom Subsystem**
 
-    In your `main.rs` file, add your custom subsystem module:
+    In your `subsystems/mod.rs` file, add your custom subsystem module:
 
     ```rust
-    mod subsystems;
+        pub mod chat;
+        pub mod game_logic;
+        pub mod leaderboard;
+        pub mod level_data;
+        pub mod logging;
+        pub mod notifications;
+        pub mod player_data;
+        pub mod startup;
 
-    // Add this line to import your custom subsystem
-    mod custom_subsystem;
+        // Add this line to include your custom subsystem
+        pub mod custom_subsystem;
     ```
 
     Update the `on_connect` function to initialize your custom subsystem:

@@ -1,4 +1,4 @@
-# Custom Subsystems in Horizon
+# Custom Subsystems and Events in Horizon
 
 This section guides you through the process of adding your own custom event to a custom subsystem in the Horizon Game Server.
 

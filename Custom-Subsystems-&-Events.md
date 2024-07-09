@@ -21,6 +21,8 @@ This section guides you through the process of adding your own custom event to a
     Add the following basic structure to your `mod.rs` file:
 
     ```rust
+    use crate::define_event;
+
     pub fn init(socket: SocketRef) {
         // Initialize your custom subsystem here
         define_event!(socket, "custom_event", custom_event_handler);
@@ -77,6 +79,8 @@ This section guides you through the process of adding your own custom event to a
     To define the custom event, add the event definition to the `init` function of your custom subsystem:
 
     ```rust
+    use crate::define_event;
+
     pub fn init(socket: SocketRef) {
         // Initialize your custom subsystem here
         define_event!(socket, "custom_event", custom_event_handler);
@@ -107,6 +111,7 @@ Here's a complete example of what your `custom_subsystem/mod.rs` file might look
 use serde_json::Value;
 use socketioxide::extract::SocketRef;
 use tracing::info;
+use crate::define_event;
 
 pub fn init(socket: SocketRef) {
     // Initialize your custom subsystem here

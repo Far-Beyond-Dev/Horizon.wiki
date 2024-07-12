@@ -164,7 +164,7 @@ fn on_connect(socket: SocketRef, Data(data): Data<Value>, players: Arc<Mutex<Vec
 
 ### Testing Your Custom Event
 
-To test your custom event, connect to the server using a Socket.IO client and emit the `custom_event`:
+To test your custom event, connect to the server using a Socket.IO client in a basic javascript app and emit the `custom_event` (Javascript was used for simplicity but any socket-io client library in any language will work):
 
 ```javascript
 const socket = io('http://localhost:3000');

@@ -1,6 +1,4 @@
-## Network Listeners
-
-### `getOnlinePlayers`
+# `getOnlinePlayers`
 
 #### What It Does
 
@@ -71,3 +69,5 @@ To implement `getOnlinePlayers` using UE5’s Blueprint system:
 
 - **Sync**: Ensure server and client JSON formats match.
 - **Future**: Pagination for large player lists will be added.
+
+---
